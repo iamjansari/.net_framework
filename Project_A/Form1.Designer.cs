@@ -45,7 +45,7 @@
             this.colourbtn.Name = "colourbtn";
             this.colourbtn.Size = new System.Drawing.Size(84, 28);
             this.colourbtn.TabIndex = 0;
-            this.colourbtn.Text = "colour";
+            this.colourbtn.Text = "&Colour";
             this.colourbtn.UseVisualStyleBackColor = true;
             this.colourbtn.Click += new System.EventHandler(this.colourbtn_Click);
             // 
@@ -61,6 +61,8 @@
             // 
             // trackBar1
             // 
+            this.trackBar1.AccessibleDescription = "Adjusts the flow-rate of the liquid filling the bucket.";
+            this.trackBar1.AccessibleName = "Liquid Flow Rate";
             this.trackBar1.Location = new System.Drawing.Point(210, 38);
             this.trackBar1.Name = "trackBar1";
             this.trackBar1.Size = new System.Drawing.Size(89, 45);
@@ -73,7 +75,7 @@
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(75, 28);
             this.button1.TabIndex = 3;
-            this.button1.Text = "close";
+            this.button1.Text = "C&lose";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
@@ -91,7 +93,7 @@
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.colourbtn);
             this.Name = "Form1";
-            this.Text = "Form1";
+            this.Text = "Liquid Simulator";
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.trackBar1)).EndInit();
