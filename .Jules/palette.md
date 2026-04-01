@@ -1,0 +1,3 @@
+## 2024-05-15 - Windows Forms Screen Reader Accessibility
+**Learning:** Unlike web development where `aria-label` and `aria-description` are the standard for conveying accessibility information to screen readers, Windows Forms utilizes specific control properties: `AccessibleName` and `AccessibleDescription`. This pattern is native to the framework and must be used to provide context for interactive elements like buttons, trackbars, and picture boxes.
+**Action:** When working on UX enhancements in a Windows Forms application, always check for and set `AccessibleName` and `AccessibleDescription` properties on controls to ensure they are properly identified and described to users relying on screen reading assistive technologies.
