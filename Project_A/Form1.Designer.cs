@@ -41,11 +41,14 @@
             // 
             // colourbtn
             // 
+            this.colourbtn.AccessibleName = "Select Liquid Colour";
+            this.colourbtn.AccessibleDescription = "Opens a dialog to select the colour of the liquid";
+            this.colourbtn.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
             this.colourbtn.Location = new System.Drawing.Point(87, 38);
             this.colourbtn.Name = "colourbtn";
             this.colourbtn.Size = new System.Drawing.Size(84, 28);
             this.colourbtn.TabIndex = 0;
-            this.colourbtn.Text = "colour";
+            this.colourbtn.Text = "Select Colour";
             this.colourbtn.UseVisualStyleBackColor = true;
             this.colourbtn.Click += new System.EventHandler(this.colourbtn_Click);
             // 
@@ -61,6 +64,9 @@
             // 
             // trackBar1
             // 
+            this.trackBar1.AccessibleName = "Flow Rate Control";
+            this.trackBar1.AccessibleDescription = "Controls the rate at which the liquid flows";
+            this.trackBar1.AccessibleRole = System.Windows.Forms.AccessibleRole.Slider;
             this.trackBar1.Location = new System.Drawing.Point(210, 38);
             this.trackBar1.Name = "trackBar1";
             this.trackBar1.Size = new System.Drawing.Size(89, 45);
@@ -69,11 +75,14 @@
             // 
             // button1
             // 
+            this.button1.AccessibleName = "Close Application";
+            this.button1.AccessibleDescription = "Closes the application";
+            this.button1.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
             this.button1.Location = new System.Drawing.Point(321, 38);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(75, 28);
             this.button1.TabIndex = 3;
-            this.button1.Text = "close";
+            this.button1.Text = "Close";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
