@@ -57,6 +57,22 @@ namespace lab5A
 
         private void Form1_Load(object sender, EventArgs e)
         {
+            // Accessibility improvements
+            colourbtn.AccessibleName = "Select Liquid Color";
+            colourbtn.AccessibleDescription = "Opens a dialog to choose the color of the liquid filling the bucket.";
+            colourbtn.AccessibleRole = AccessibleRole.PushButton;
+
+            trackBar1.AccessibleName = "Fill Rate";
+            trackBar1.AccessibleDescription = "Adjusts the speed at which the liquid fills the bucket. Higher values mean faster filling.";
+            trackBar1.AccessibleRole = AccessibleRole.Slider;
+
+            button1.AccessibleName = "Close Application";
+            button1.AccessibleDescription = "Exits the application.";
+            button1.AccessibleRole = AccessibleRole.PushButton;
+
+            pictureBox1.AccessibleName = "Faucet Image";
+            pictureBox1.AccessibleDescription = "Decorative image of a faucet.";
+            pictureBox1.AccessibleRole = AccessibleRole.Graphic;
         }
 
         private void colourbtn_Click(object sender, EventArgs e)
