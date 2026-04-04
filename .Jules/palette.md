@@ -1,0 +1,3 @@
+## 2025-01-20 - Animation Trackbars require explicit AccessibleDescriptions
+**Learning:** Trackbars that control purely visual animations (like the liquid fill rate in this app) are inherently inaccessible to screen reader users because the visual feedback (animation speed) cannot be seen.
+**Action:** When using input controls for purely visual animation effects, always provide an explicit `AccessibleDescription` explaining exactly what the control does and what changing its value means conceptually.
