@@ -43,9 +43,11 @@
             // 
             this.colourbtn.Location = new System.Drawing.Point(87, 38);
             this.colourbtn.Name = "colourbtn";
+            this.colourbtn.AccessibleName = "Colour";
+            this.colourbtn.AccessibleDescription = "Opens a dialog to select the liquid colour.";
             this.colourbtn.Size = new System.Drawing.Size(84, 28);
             this.colourbtn.TabIndex = 0;
-            this.colourbtn.Text = "colour";
+            this.colourbtn.Text = "Colour";
             this.colourbtn.UseVisualStyleBackColor = true;
             this.colourbtn.Click += new System.EventHandler(this.colourbtn_Click);
             // 
@@ -54,6 +56,9 @@
             this.pictureBox1.Image = global::lab5A.Properties.Resources.Faucet;
             this.pictureBox1.Location = new System.Drawing.Point(160, 89);
             this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.AccessibleName = "Faucet Image";
+            this.pictureBox1.AccessibleDescription = "Image of a faucet where the liquid comes from.";
+            this.pictureBox1.AccessibleRole = System.Windows.Forms.AccessibleRole.Graphic;
             this.pictureBox1.Size = new System.Drawing.Size(89, 68);
             this.pictureBox1.TabIndex = 1;
             this.pictureBox1.TabStop = false;
@@ -63,6 +68,8 @@
             // 
             this.trackBar1.Location = new System.Drawing.Point(210, 38);
             this.trackBar1.Name = "trackBar1";
+            this.trackBar1.AccessibleName = "Flow Rate Control";
+            this.trackBar1.AccessibleDescription = "Adjusts the speed of the liquid filling the bucket.";
             this.trackBar1.Size = new System.Drawing.Size(89, 45);
             this.trackBar1.TabIndex = 2;
             this.trackBar1.Scroll += new System.EventHandler(this.trackBar1_Scroll);
@@ -71,9 +78,11 @@
             // 
             this.button1.Location = new System.Drawing.Point(321, 38);
             this.button1.Name = "button1";
+            this.button1.AccessibleName = "Close";
+            this.button1.AccessibleDescription = "Closes the application.";
             this.button1.Size = new System.Drawing.Size(75, 28);
             this.button1.TabIndex = 3;
-            this.button1.Text = "close";
+            this.button1.Text = "Close";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
