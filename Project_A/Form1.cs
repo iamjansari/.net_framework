@@ -35,6 +35,23 @@ namespace lab5A
         {
             InitializeComponent();
             
+            // Accessibility Improvements
+            trackBar1.AccessibleName = "Flow Rate";
+            trackBar1.AccessibleDescription = "Controls the speed of the liquid animation filling the bucket.";
+            trackBar1.AccessibleRole = System.Windows.Forms.AccessibleRole.Slider;
+
+            colourbtn.AccessibleName = "Select Color";
+            colourbtn.AccessibleDescription = "Opens a color dialog to choose the liquid's color.";
+            colourbtn.AccessibleRole = System.Windows.Forms.AccessibleRole.Button;
+
+            button1.AccessibleName = "Close Application";
+            button1.AccessibleDescription = "Closes the simulation window.";
+            button1.AccessibleRole = System.Windows.Forms.AccessibleRole.Button;
+
+            pictureBox1.AccessibleName = "Faucet";
+            pictureBox1.AccessibleDescription = "Visual representation of the liquid source.";
+            pictureBox1.AccessibleRole = System.Windows.Forms.AccessibleRole.Graphic;
+
             this.Paint += new PaintEventHandler(form1_Paint);  //Registers the Paint event handler
         }
 

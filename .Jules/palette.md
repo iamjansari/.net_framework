@@ -1,0 +1,3 @@
+## 2026-04-06 - Windows Forms Animation Accessibility
+**Learning:** For purely visual animation effects (like trackbars controlling animation speed), screen reader users lack context on what the control does visually. Providing an explicit `AccessibleDescription` is critical to explain the conceptual effect of the value change, as the visual feedback is inherently inaccessible.
+**Action:** Always add `AccessibleName`, `AccessibleDescription`, and `AccessibleRole` to interactive UI elements in Windows Forms applications, especially those controlling visual states, to ensure equivalent access for screen reader users.
