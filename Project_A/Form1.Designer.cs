@@ -61,6 +61,9 @@
             // 
             // trackBar1
             // 
+            this.trackBar1.AccessibleDescription = "Adjusts the flow-rate of the liquid filling the bucket.";
+            this.trackBar1.AccessibleName = "Flow Rate";
+            this.trackBar1.AccessibleRole = System.Windows.Forms.AccessibleRole.Slider;
             this.trackBar1.Location = new System.Drawing.Point(210, 38);
             this.trackBar1.Name = "trackBar1";
             this.trackBar1.Size = new System.Drawing.Size(89, 45);
