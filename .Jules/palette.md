@@ -1,0 +1,3 @@
+## 2024-03-24 - Screen Reader Support for purely visual animations
+**Learning:** For purely visual animation effects in Windows Forms (like a trackbar controlling the fill speed of a bucket), screen reader users are unable to perceive the visual effect. It is essential to add `AccessibleDescription` properties to explain the *conceptual effect* of these controls on the UI, not just what the control is.
+**Action:** Always provide explicit `AccessibleDescription` properties for controls that drive purely visual effects or animations.
