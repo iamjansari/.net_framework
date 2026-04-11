@@ -1,0 +1,3 @@
+## 2024-03-20 - Adding Accessibility to Purely Visual Animation Controls
+**Learning:** Purely visual animation controls (such as the trackbar that controls the animation speed of the liquid filling the bucket in `lab5A`) require explicit `AccessibleDescription` properties. Since the visual effect (faster liquid flow) is inherently inaccessible to screen readers, providing this property ensures users of assistive technologies understand the conceptual effect of changing the control's value.
+**Action:** Always provide an explicit `AccessibleDescription` for any purely visual animation controls explaining the conceptual effect of the value change.
