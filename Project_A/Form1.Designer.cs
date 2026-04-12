@@ -45,7 +45,10 @@
             this.colourbtn.Name = "colourbtn";
             this.colourbtn.Size = new System.Drawing.Size(84, 28);
             this.colourbtn.TabIndex = 0;
-            this.colourbtn.Text = "colour";
+            this.colourbtn.Text = "Colour";
+            this.colourbtn.AccessibleName = "Colour";
+            this.colourbtn.AccessibleDescription = "Select the colour of the liquid";
+            this.colourbtn.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
             this.colourbtn.UseVisualStyleBackColor = true;
             this.colourbtn.Click += new System.EventHandler(this.colourbtn_Click);
             // 
@@ -65,6 +68,9 @@
             this.trackBar1.Name = "trackBar1";
             this.trackBar1.Size = new System.Drawing.Size(89, 45);
             this.trackBar1.TabIndex = 2;
+            this.trackBar1.AccessibleName = "Flow Rate";
+            this.trackBar1.AccessibleDescription = "Adjusts the flow rate of the liquid filling the bucket";
+            this.trackBar1.AccessibleRole = System.Windows.Forms.AccessibleRole.Slider;
             this.trackBar1.Scroll += new System.EventHandler(this.trackBar1_Scroll);
             // 
             // button1
@@ -73,7 +79,10 @@
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(75, 28);
             this.button1.TabIndex = 3;
-            this.button1.Text = "close";
+            this.button1.Text = "Close";
+            this.button1.AccessibleName = "Close";
+            this.button1.AccessibleDescription = "Closes the application";
+            this.button1.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
