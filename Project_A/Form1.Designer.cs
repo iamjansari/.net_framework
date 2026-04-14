@@ -41,6 +41,8 @@
             // 
             // colourbtn
             // 
+            this.colourbtn.AccessibleName = "Choose Color";
+            this.colourbtn.AccessibleDescription = "Opens a dialog to choose the color of the liquid.";
             this.colourbtn.Location = new System.Drawing.Point(87, 38);
             this.colourbtn.Name = "colourbtn";
             this.colourbtn.Size = new System.Drawing.Size(84, 28);
@@ -61,6 +63,8 @@
             // 
             // trackBar1
             // 
+            this.trackBar1.AccessibleName = "Flow Rate";
+            this.trackBar1.AccessibleDescription = "Adjusts the flow rate of the liquid filling the bucket.";
             this.trackBar1.Location = new System.Drawing.Point(210, 38);
             this.trackBar1.Name = "trackBar1";
             this.trackBar1.Size = new System.Drawing.Size(89, 45);
@@ -69,6 +73,8 @@
             // 
             // button1
             // 
+            this.button1.AccessibleName = "Close Application";
+            this.button1.AccessibleDescription = "Closes the application.";
             this.button1.Location = new System.Drawing.Point(321, 38);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(75, 28);
