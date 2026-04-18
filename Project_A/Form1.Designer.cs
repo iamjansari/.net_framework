@@ -41,6 +41,9 @@
             // 
             // colourbtn
             // 
+            this.colourbtn.AccessibleName = "Select Liquid Colour";
+            this.colourbtn.AccessibleDescription = "Opens a dialog to choose the colour of the liquid";
+            this.colourbtn.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
             this.colourbtn.Location = new System.Drawing.Point(87, 38);
             this.colourbtn.Name = "colourbtn";
             this.colourbtn.Size = new System.Drawing.Size(84, 28);
@@ -51,6 +54,9 @@
             // 
             // pictureBox1
             // 
+            this.pictureBox1.AccessibleName = "Faucet";
+            this.pictureBox1.AccessibleDescription = "Image of a faucet pouring liquid";
+            this.pictureBox1.AccessibleRole = System.Windows.Forms.AccessibleRole.Graphic;
             this.pictureBox1.Image = global::lab5A.Properties.Resources.Faucet;
             this.pictureBox1.Location = new System.Drawing.Point(160, 89);
             this.pictureBox1.Name = "pictureBox1";
@@ -61,6 +67,9 @@
             // 
             // trackBar1
             // 
+            this.trackBar1.AccessibleName = "Liquid Flow Rate";
+            this.trackBar1.AccessibleDescription = "Adjusts the flow rate of the liquid filling the bucket. Higher values increase animation speed.";
+            this.trackBar1.AccessibleRole = System.Windows.Forms.AccessibleRole.Slider;
             this.trackBar1.Location = new System.Drawing.Point(210, 38);
             this.trackBar1.Name = "trackBar1";
             this.trackBar1.Size = new System.Drawing.Size(89, 45);
@@ -69,6 +78,9 @@
             // 
             // button1
             // 
+            this.button1.AccessibleName = "Close Application";
+            this.button1.AccessibleDescription = "Closes the application";
+            this.button1.AccessibleRole = System.Windows.Forms.AccessibleRole.PushButton;
             this.button1.Location = new System.Drawing.Point(321, 38);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(75, 28);
