@@ -35,6 +35,23 @@ namespace lab5A
         {
             InitializeComponent();
             
+            // Accessibility metadata
+            trackBar1.AccessibleName = "Flow rate";
+            trackBar1.AccessibleDescription = "Adjusts the flow rate of the liquid filling the bucket. Higher values increase the animation speed of the liquid.";
+            trackBar1.AccessibleRole = AccessibleRole.Slider;
+
+            colourbtn.AccessibleName = "Color picker";
+            colourbtn.AccessibleDescription = "Select the color of the liquid.";
+            colourbtn.AccessibleRole = AccessibleRole.PushButton;
+
+            button1.AccessibleName = "Close";
+            button1.AccessibleDescription = "Closes the application.";
+            button1.AccessibleRole = AccessibleRole.PushButton;
+
+            pictureBox1.AccessibleName = "Faucet";
+            pictureBox1.AccessibleDescription = "Graphic of a faucet.";
+            pictureBox1.AccessibleRole = AccessibleRole.Graphic;
+
             this.Paint += new PaintEventHandler(form1_Paint);  //Registers the Paint event handler
         }
 
