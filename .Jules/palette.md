@@ -1,0 +1,3 @@
+## 2024-05-18 - [Add Screen Reader Support to Visual Flow Control]
+**Learning:** For purely visual animations in Windows Forms (like the liquid filling the bucket), trackbars controlling the visual effects are inaccessible to screen-readers unless given explicit `AccessibleDescription` properties. The visual feedback of the animation is inherently opaque to assistive technologies.
+**Action:** Always provide explicit accessibility attributes (`AccessibleName`, `AccessibleDescription`, `AccessibleRole`) for interactive elements that control visual animations to clearly explain the conceptual effect to users.
