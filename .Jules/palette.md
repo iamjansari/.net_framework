@@ -1,0 +1,3 @@
+## 2024-05-24 - Provide Context for Visual Animation Controls in Windows Forms
+**Learning:** When using Windows Forms, UI controls that manipulate purely visual animations (e.g., a TrackBar controlling the speed of a drawing animation like liquid filling a bucket) lack inherent context for screen reader users. The visible effect of changing the control's value is inaccessible.
+**Action:** Always provide an explicit `AccessibleDescription` on such controls that clearly explains the conceptual effect of modifying their value (e.g., "Adjusts the flow rate of the liquid filling the bucket. Higher values result in faster filling animation."), so visually impaired users understand what the control actually does within the application's context.
