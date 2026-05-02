@@ -41,6 +41,8 @@
             // 
             // colourbtn
             // 
+            this.colourbtn.AccessibleDescription = "Opens a color picker to select the liquid color.";
+            this.colourbtn.AccessibleName = "Choose Color";
             this.colourbtn.Location = new System.Drawing.Point(87, 38);
             this.colourbtn.Name = "colourbtn";
             this.colourbtn.Size = new System.Drawing.Size(84, 28);
@@ -51,6 +53,8 @@
             // 
             // pictureBox1
             // 
+            this.pictureBox1.AccessibleDescription = "An image of a faucet where the liquid pours out.";
+            this.pictureBox1.AccessibleName = "Faucet Image";
             this.pictureBox1.Image = global::lab5A.Properties.Resources.Faucet;
             this.pictureBox1.Location = new System.Drawing.Point(160, 89);
             this.pictureBox1.Name = "pictureBox1";
@@ -61,6 +65,8 @@
             // 
             // trackBar1
             // 
+            this.trackBar1.AccessibleDescription = "Controls the flow rate of the liquid. Higher values fill the bucket faster.";
+            this.trackBar1.AccessibleName = "Flow Rate Slider";
             this.trackBar1.Location = new System.Drawing.Point(210, 38);
             this.trackBar1.Name = "trackBar1";
             this.trackBar1.Size = new System.Drawing.Size(89, 45);
@@ -69,6 +75,8 @@
             // 
             // button1
             // 
+            this.button1.AccessibleDescription = "Closes the application window.";
+            this.button1.AccessibleName = "Close Application";
             this.button1.Location = new System.Drawing.Point(321, 38);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(75, 28);
