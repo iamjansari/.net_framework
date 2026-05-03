@@ -1,0 +1,3 @@
+## 2024-05-18 - [Accessible Descriptions for Visual Animations]
+**Learning:** Purely visual animation effects (e.g., trackbars controlling animation speed) are inherently inaccessible to screen readers unless provided with an explicit `AccessibleDescription`. It's crucial to explain the *conceptual effect* of the value change so users understand what the control does, even if they can't see the animation.
+**Action:** Always add `AccessibleDescription` and `AccessibleName` to UI controls like TrackBars that manipulate visual-only feedback, clearly describing the cause-and-effect relationship of the control's interaction.
